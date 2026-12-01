@@ -20,9 +20,9 @@
 
 I work on free knowledge, Bengali-language content, and the tools that keep Wikimedia projects running — and I build the bots and dashboards that support them.
 
-- **BSc in Electrical & Electronic Engineering**, Green University of Bangladesh (Feb 2022 – Aug 2026)
+- **BSc in Electrical & Electronic Engineering**, Green University of Bangladesh (2022 – 2026)
 - **Treasurer**, Wikimedia Bangladesh Executive Committee (2026–2027)
-- **Deputy Coordinator**, Dhaka Wikimedia Community · **Co-founder**, [Bangla WikiConnect](https://bnwp.org)
+- **Deputy Coordinator**, Dhaka Wikimedia Community · **Co-founder**, [Bangla WikiConnect](https://connect.bnwp.org)
 - **Wikimedia Steward since 2025** — cross-wiki trust & safety, locks, global blocks and community support
 - **Bangla Wikipedia administrator & oversighter**, Bangla Wikibooks administrator, Global Rollbacker, VRT agent
 
